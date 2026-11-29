@@ -1,0 +1,24 @@
+@import url('https://fonts.cdnfonts.com/css/rousset-bilast');
+@import url('https://fonts.cdnfonts.com/css/herova');
+@import url('https://fonts.cdnfonts.com/css/lovan'); 
+
+.starrylady{width:100%;width:100%;height:auto;padding:10px;}
+.sl-banner{border:1px solid #0C021B;border-radius:2px;}
+.sl-top{margin:auto;display:flex;justify-content:space-evenly;} 
+.sl-esleft{width:400px;height: 100px;background-color:#0E0110;border:1px solid #070018;font-family: 'Lovan'; font-size:50px; color: white; text-transform: uppercase; text-align: center;letter-spacing:7px;align-content: center;margin:3px;padding:5px;}
+.sl-esleft span{font-family:'Herova';font-size:13px;font-style:italic;color:#978CAF;alignment-baseline: hanging;} 
+.sl-esleft nm{color:#aa842b;} 
+.sl-esright{width:100px;height:100px;object-fit:cover;margin: 3px;border:1px solid #070018;} 
+.sl-back{width:100%;height:auto;min-height:400px;background: linear-gradient(to top,#020002,#0E0110);margin-top: -2.7%;}
+.sl-ava{width:200px;height:320px;object-fit:cover;border:1px solid red;border-radius:181px 181px 0 0;margin: 3%;border: 2px solid #aa842b;} 
+.sl-id{display:flex;justify-content:space-around;margin:auto;}
+.sl-ficheid{text-align:justify;margin:3%;width: 60%;} 
+.sl-quest{text-align:center;font-family:'Rousset Bilast';font-size:41px;color:#978CAF;} 
+inff{font-family: 'Lovan';font-size: 21px;color: #aa842b;text-transform: lowercase;letter-spacing: 3px;text-decoration-inset: -0.5em;box-shadow: inset 0px -6px 0px #261734b5;} 
+.sl-perso{font-style:italic;padding:10px 10px 0 10px;color: #c7bcd2;}
+.sl-idcontent{max-height: 255px;overflow: auto;padding-right: 10px;} 
+.sl-precis{width:94%;margin:auto;text-align:justify;} 
+.sl-histoalg{display:flex;justify-content:space-evenly;} 
+.sl-icos{display:grid;margin-left: 2%;} 
+.sl-icos img{width: 70px; height: 70px;margin:5px;} 
+.chrono date{color: #978CAF;}
