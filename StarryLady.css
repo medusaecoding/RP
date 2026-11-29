@@ -16,7 +16,7 @@
 .sl-ficheid{text-align:justify;margin:3%;width: 60%;} 
 .sl-quest{text-align:center;font-family:'Rousset Bilast';font-size:39px;color:#978CAF;} 
 inff{font-family: 'Lovan';font-size: 21px;color: #aa842b;text-transform: lowercase;letter-spacing: 3px;text-decoration-inset: -0.5em;box-shadow: inset 0px -6px 0px #261734b5;} 
-.sl-perso{font-style:italic;padding:10px 10px 0 10px;color: #c7bcd2;}
+.sl-perso{padding:10px 10px 0 10px;color: #c7bcd2;font-size: 13px;}
 .sl-idcontent{max-height: 255px;overflow: auto;padding-right: 10px;} 
 .sl-precis{width:94%;margin:auto;text-align:justify;} 
 .sl-histoalg{display:flex;justify-content:space-evenly;} 
