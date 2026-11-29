@@ -3,7 +3,7 @@
 @import url('https://fonts.cdnfonts.com/css/lovan'); 
 
 .starrylady{width:100%;width:100%;height:auto;padding:10px;}
-.sl-banner{border:1px solid #0C021B;border-radius:2px;}
+.sl-banner{border-radius:2px;}
 .sl-top{margin:auto;display:flex;justify-content:space-evenly;} 
 .sl-esleft{width:400px;height: 100px;background-color:#0E0110;border:1px solid #070018;font-family: 'Lovan'; font-size:50px; color: white; text-transform: uppercase; text-align: center;letter-spacing:7px;align-content: center;margin:3px;padding:5px;}
 .sl-esleft span{font-family:'Herova';font-size:13px;font-style:italic;color:#978CAF;alignment-baseline: hanging;} 
